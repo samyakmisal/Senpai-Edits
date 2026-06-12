@@ -181,6 +181,11 @@
             gap: 12px;
         }
 
+        .topbar-toggle {
+            display: flex;
+            align-items: center;
+        }
+
         .theme-toggle {
             width: 48px;
             height: 48px;
@@ -865,8 +870,21 @@
             }
 
             .nav,
-            .topbar-actions {
+            .topbar-contact {
                 display: none;
+            }
+
+            .topbar-inner {
+                align-items: center;
+            }
+
+            .topbar-actions {
+                display: flex;
+                margin-left: auto;
+            }
+
+            .topbar-toggle {
+                display: flex;
             }
 
             .hero {
@@ -1001,9 +1019,13 @@
                 </nav>
 
                 <div class="topbar-actions">
-                    <button class="btn theme-toggle" id="themeToggle" type="button" aria-label="Switch color mode">☀</button>
+                    <div class="topbar-toggle">
+                        <button class="btn theme-toggle" id="themeToggle" type="button" aria-label="Switch color mode">☀</button>
+                    </div>
+                    <div class="topbar-contact">
                     <a class="btn btn-secondary" id="topCallButton" href="#">Call</a>
                     <a class="btn btn-primary" id="topWhatsappButton" href="#">WhatsApp</a>
+                    </div>
                 </div>
             </div>
         </header>
